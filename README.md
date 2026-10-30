@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on any kind of project
 - 📫 How to reach me ...
           --> e-mail 📧 -> anupsahu0703@gmail.com
-          -->Mo. No. -> +919399592497
+          -->Mo. No. -> -----
             ---
 Author - Anup Sahu (Developer)
 
