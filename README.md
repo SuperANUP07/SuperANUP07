@@ -39,7 +39,7 @@ An automated cybersecurity threat intelligence pipeline that collects, processes
 
 🌐 Live: https://cryptrion-threats.vercel.app/
 
-📂 Repository: https://github.com/SuperANUP07/cryptrion-threats
+📂 Repository: https://github.com/SuperANUP07
 
 ### 🌐 Connect With Me
 
