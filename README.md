@@ -28,6 +28,12 @@ I'm a Computer Science graduate and CEH-certified cybersecurity professional int
 
 ## 🛠️ Technical Skills
 
+🗄️ Databases
+
+- MySQL
+- MongoDB
+- Redis
+
 ### 💻 Programming Languages
 - Python
 - JavaScript
