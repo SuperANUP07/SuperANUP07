@@ -26,6 +26,57 @@ I'm a Computer Science graduate and CEH-certified cybersecurity professional int
 - **Programming:** Python, Java, JavaScript, SQL.
 - **Platforms:** Linux, Windows, GitHub.
 
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+- Python
+- JavaScript
+- Core Java
+- Advanced Java
+- SQL
+
+### 🌐 Frontend Development
+- HTML5
+- CSS3
+- JavaScript
+- React.js (Currently Learning)
+
+### ⚙️ Backend Development
+- Node.js
+- Express.js
+- Core Java & Advanced Java
+- Spring Boot (Currently Learning)
+- REST API Development
+
+### 🛡️ Cybersecurity
+- Certified Ethical Hacker (CEH)
+- Web Application Penetration Testing
+- Vulnerability Assessment & Penetration Testing (VAPT)
+- OWASP Top 10
+- Application Security
+- Threat Intelligence
+- IOC Analysis
+
+### 📊 SIEM & Security Tools
+- Splunk
+- IBM QRadar
+- Burp Suite
+- Nmap
+- Nessus
+
+### 🗄️ Database & Development Tools
+- MySQL
+- Redis
+- Git & GitHub
+- GitHub Actions
+- Visual Studio Code
+- IntelliJ IDEA
+- Vercel
+
+### 🖥️ Operating Systems
+- Linux
+- Windows
+
 ### 🛡️ Featured Project
 
 **Cryptrion Threats — Automated Threat Intelligence Platform**
